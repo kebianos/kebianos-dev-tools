@@ -1,0 +1,5 @@
+kebianos-dev-tools (1.0) stable; urgency=medium
+
+  * Primer version de meta paquete de las herramientas de desarrollo usadas para la creacion de apps y debs para Kebianos
+
+ -- Daniel <danny.mg302@gmail.com>  Wed, 23 Dec 2026 22:24:00 -0500

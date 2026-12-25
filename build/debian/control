@@ -1,0 +1,12 @@
+Source: kebianos-dev-tools
+Section: utils
+Priority: optional
+Maintainer: Daniel Magon <danny.mg302@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: kebianos-dev-tools
+Architecture: all
+Depends: ${misc:Depends}, devscripts, build-essential, debhelper, live-build
+Description: Herramientas usadas para el desarrollo de Kebian OS

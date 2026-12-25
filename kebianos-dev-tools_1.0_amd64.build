@@ -1,0 +1,41 @@
+ dpkg-buildpackage -us -uc -ui -b
+dpkg-buildpackage: información: paquete fuente kebianos-dev-tools
+dpkg-buildpackage: información: versión de las fuentes 1.0
+dpkg-buildpackage: información: distribución de las fuentes stable
+dpkg-buildpackage: información: fuentes modificadas por Daniel <danny.mg302@gmail.com>
+ dpkg-source --before-build .
+dpkg-buildpackage: información: arquitectura del sistema amd64
+ debian/rules clean
+dh clean
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   dh_auto_install --destdir=debian/kebianos-dev-tools/
+   dh_installdocs
+   dh_installchangelogs
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   dh_compress
+   dh_fixperms
+   dh_missing
+   dh_installdeb
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: construyendo el paquete `kebianos-dev-tools' en `../kebianos-dev-tools_1.0_all.deb'.
+ dpkg-genbuildinfo --build=binary -O../kebianos-dev-tools_1.0_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../kebianos-dev-tools_1.0_amd64.changes
+dpkg-genchanges: información: binary-only upload (no source code included)
+ dpkg-source --after-build .
+dpkg-buildpackage: información: subida sólo de binarios (no se incluye ninguna fuente)
+Now running lintian kebianos-dev-tools_1.0_amd64.changes ...
+E: kebianos-dev-tools: extended-description-is-empty
+W: kebianos-dev-tools: binary-package-depends-on-toolchain-package Depends: debhelper
+W: kebianos-dev-tools: debian-changelog-line-too-long [usr/share/doc/kebianos-dev-tools/changelog.gz:3]
+W: kebianos-dev-tools: empty-binary-package
+Finished running lintian.

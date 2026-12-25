@@ -1,0 +1,25 @@
+Format: 1.8
+Date: Wed, 23 Dec 2026 22:24:00 -0500
+Source: kebianos-dev-tools
+Binary: kebianos-dev-tools
+Architecture: all
+Version: 1.0
+Distribution: stable
+Urgency: medium
+Maintainer: Daniel Magon <danny.mg302@gmail.com>
+Changed-By: Daniel <danny.mg302@gmail.com>
+Description:
+ kebianos-dev-tools - Herramientas usadas para el desarrollo de Kebian OS
+Changes:
+ kebianos-dev-tools (1.0) stable; urgency=medium
+ .
+   * Primer version de meta paquete de las herramientas de desarrollo usadas para la creacion de apps y debs para Kebianos
+Checksums-Sha1:
+ 44eb73a828e22809175453f33c67b8cca3e77e5e 1548 kebianos-dev-tools_1.0_all.deb
+ 60344fb74e23cc5c150076a7afa2962ffa6ef48e 4975 kebianos-dev-tools_1.0_amd64.buildinfo
+Checksums-Sha256:
+ de784c4349da0dbd837e489b4557e268fcb8e8600b9b1f6bb5c4f28aabbc4ace 1548 kebianos-dev-tools_1.0_all.deb
+ dda557cbb1c40da3e8a5044e0ba925cdb37737bc9de66b50a8eda1f2fef58053 4975 kebianos-dev-tools_1.0_amd64.buildinfo
+Files:
+ 905ad7389221b68968bfead07280f979 1548 utils optional kebianos-dev-tools_1.0_all.deb
+ 9c3cca3df0cda61fa10bf39145dd157c 4975 utils optional kebianos-dev-tools_1.0_amd64.buildinfo

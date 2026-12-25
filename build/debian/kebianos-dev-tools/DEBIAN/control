@@ -1,0 +1,9 @@
+Package: kebianos-dev-tools
+Version: 1.0
+Architecture: all
+Maintainer: Daniel Magon <danny.mg302@gmail.com>
+Installed-Size: 8
+Depends: devscripts, build-essential, debhelper, live-build
+Section: utils
+Priority: optional
+Description: Herramientas usadas para el desarrollo de Kebian OS
